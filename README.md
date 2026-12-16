@@ -1,27 +1,44 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Tejas Handigol — AI, security and human-centered software" width="100%">
+<img src="./assets/neon-terminal.svg" width="100%" alt="Tejas Handigol — AI builder, AIML student, Bengaluru. Real-time intelligence and secure software.">
 
-[**LinkedIn**](https://www.linkedin.com/in/tejashandigol/) &nbsp; / &nbsp; [**Try Muse AI**](https://muse-by-tejas.vercel.app/) &nbsp; / &nbsp; [**Explore my repositories**](https://github.com/tejas-ai?tab=repositories)
+[**LinkedIn ↗**](https://www.linkedin.com/in/tejashandigol/) &nbsp; • &nbsp; [**Launch Muse AI ↗**](https://muse-by-tejas.vercel.app/) &nbsp; • &nbsp; [**Repositories ↗**](https://github.com/tejas-ai?tab=repositories)
 
 </div>
 
-## Hey, I'm Tejas.
+## `~/featured-projects` // 01
 
-I'm a Computer Science (AI & ML) student at **RNS Institute of Technology, Bengaluru**, exploring the intersection of multimodal AI, application security and thoughtful product design.
+<div align="center">
 
-I enjoy turning ideas into usable software — from real-time AI companions to privacy-focused tools and campus navigation.
+<a href="https://muse-by-tejas.vercel.app/"><img src="./assets/neon-muse.svg" width="49%" alt="Muse AI — live voice, avatars and visual grounding"></a>
+<img src="./assets/neon-saathi.svg" width="49%" alt="RNS Saathi — offline-first campus navigation">
 
-## Selected work
+<a href="https://github.com/tejas-ai/ghostbyte"><img src="./assets/neon-ghost.svg" width="49%" alt="QuietSend — browser steganography and encryption"></a>
+<a href="https://github.com/tejas-ai/orbit-blr"><img src="./assets/neon-orbit.svg" width="49%" alt="ORBIT BLR — Bengaluru tech event discovery"></a>
 
-| Project | What I'm building |
-| :--- | :--- |
-| **[Muse AI](https://muse-by-tejas.vercel.app/)** | A multimodal AI companion with live voice, animated avatars and camera intelligence. Exploring real-time visual grounding and persistent object highlighting. |
-| **[QuietSend / GhostByte](https://github.com/tejas-ai/ghostbyte)** | Open-source browser steganography with local file processing, authenticated encryption, image and WAV carriers. [Try the app](https://ghostbyte-seven.vercel.app/). |
-| **[ORBIT BLR](https://github.com/tejas-ai/orbit-blr)** | A discovery platform for free, in-person technology events in Bengaluru, with an interactive 3D radar. |
-| **RNS Saathi** | A collaborative campus wayfinding project. My focus: GPS navigation, routing algorithms and offline-first architecture. |
-| **[Sentinell](https://github.com/tejas-ai/SENTINELL-v2.5.0-live)** | AI-assisted audio and image analysis with risk explanations and PDF reports. An investigative aid, not forensic proof. |
-| **[PRISM AI](https://github.com/tejas-ai/prism-ai-rnsit)** | A student AI club platform combining expressive visual design and member workflows. |
+<a href="https://github.com/tejas-ai/SENTINELL-v2.5.0-live"><img src="./assets/neon-sentinell.svg" width="49%" alt="Sentinell — AI-assisted media analysis"></a>
+<a href="https://github.com/tejas-ai/prism-ai-rnsit"><img src="./assets/neon-prism.svg" width="49%" alt="PRISM AI — student AI club platform"></a>
+
+</div>
+
+Currently exploring **persistent visual highlighting, multimodal conversation and real-time camera tracking** in Muse AI. RNS Saathi is a collaborative campus project; Sentinell is an investigative aid, not forensic proof.
+
+## `~/stack` // 02
+
+<img src="./assets/neon-stack.svg" width="100%" alt="Development tools: JavaScript, TypeScript, Python, Node.js, React, Gemini, Canvas, Web Crypto, Playwright, Vercel, Cloudflare and PWA">
+
+## `~/activity` // 03
+
+<img src="./assets/neon-stats.svg" width="100%" alt="Contribution snapshot as of December 16, 2026: 491 across 2023–2026; 468 in 2026, 22 in 2025, zero in 2024, one in 2023.">
+
+## `~/contribution-city` // 04
+
+<img src="./assets/neon-city.svg" width="100%" alt="Stylized neon skyline representing 491 contributions across four calendar years. Each building represents up to ten contributions within a year. The city is illustrative, not a daily contribution map.">
+
+<sub>Original self-hosted SVG artwork. Counts are a dated snapshot from the profile history, not a live API feed. The standard GitHub activity graph below remains the live record.</sub>
+
+<details>
+<summary><strong>~/lab — security projects, credentials and more</strong></summary>
 
 ### Project in focus — QuietSend
 
@@ -54,12 +71,14 @@ Local processing. AES-GCM authenticated encryption. Guided hide and reveal workf
 
 [OptiDay AI](https://github.com/tejas-ai/OptiDay-AI) · [CityLens AR](https://github.com/tejas-ai/CityLens-AR) · [LinguistAI](https://github.com/tejas-ai/LinguistAI) · [BotanicaAI](https://github.com/tejas-ai/BotanicaAI) · [Virtual Food Photographer](https://github.com/tejas-ai/Virtual-Food-Photographer) · [Smart Piggy Bank](https://github.com/tejas-ai/smart-piggy-bank)
 
+</details>
+
 ---
 
 <div align="center">
 
-**Curiosity first. Build with purpose. Keep improving.**
+`CREATE. EXPERIMENT. SHIP.`
 
-Bengaluru, India &nbsp; · &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/tejashandigol/)
+**Tejas Handigol** · Bengaluru, India · [Connect on LinkedIn](https://www.linkedin.com/in/tejashandigol/)
 
 </div>
