@@ -2,19 +2,36 @@
 
 <img src="./assets/exe-hero-smooth.svg" width="100%" alt="TEJAS.EXE — Tejas Handigol, AI builder and AIML student at RNS Institute of Technology, Bengaluru.">
 
-[**LINKEDIN**](https://www.linkedin.com/in/tejashandigol/) &nbsp; / &nbsp; [**TRY MUSE AI**](https://muse-by-tejas.vercel.app/) &nbsp; / &nbsp; [**SOURCE & REPOSITORIES**](https://github.com/tejas-ai?tab=repositories)
+[**LinkedIn**](https://www.linkedin.com/in/tejashandigol/) · [**Muse AI**](https://muse-by-tejas.vercel.app/) · [**Repos**](https://github.com/tejas-ai?tab=repositories)
 
 </div>
 
-> Building real-time AI experiences, privacy-focused tools and software that solves everyday problems.
+**Tejas Handigol** — AIML student at RNSIT, Bengaluru.
 
-## `~/featured` — 01
+Building real-time AI experiences, privacy-focused tools and software that solves everyday problems.
+
+## 01 / Featured
 
 <a href="https://muse-by-tejas.vercel.app/"><img src="./assets/exe-muse.svg" width="100%" alt="Muse AI — native voice, animated avatars and camera intelligence. Concept illustration."></a>
 
+**Muse AI** · Real-time voice, animated avatars and camera intelligence. Exploring persistent object highlighting and conversational visual understanding.
+
 [**Launch Muse AI ↗**](https://muse-by-tejas.vercel.app/)
 
-## `~/projects` — 02
+## 02 / Projects
+
+**[QuietSend](https://github.com/tejas-ai/ghostbyte)** — local steganography and AES-GCM encryption in the browser.
+
+**RNS Saathi** — collaborative, offline-first campus navigation and GPS routing.
+
+**[ORBIT BLR](https://github.com/tejas-ai/orbit-blr)** — Bengaluru tech event discovery with an interactive 3D radar.
+
+**[Sentinell](https://github.com/tejas-ai/SENTINELL-v2.5.0-live)** — AI-assisted media analysis and risk reports.
+
+**[PRISM AI](https://github.com/tejas-ai/prism-ai-rnsit)** — a student AI club platform.
+
+<details>
+<summary>Open neon project gallery</summary>
 
 <div align="center">
 
@@ -28,27 +45,40 @@
 
 </div>
 
-**QuietSend // real product, real interface**
+</details>
+
+<details>
+<summary>View real QuietSend interface &amp; validation</summary>
+
+**QuietSend // product screenshot**
 
 [<img src="https://raw.githubusercontent.com/tejas-ai/ghostbyte/main/docs/launch/01-carrier-studio.png" width="100%" alt="Actual screenshot of the QuietSend carrier studio">](https://ghostbyte-seven.vercel.app/)
 
 [Live app](https://ghostbyte-seven.vercel.app/) · [Source](https://github.com/tejas-ai/ghostbyte) · [Validation report](https://github.com/tejas-ai/ghostbyte/blob/main/review-reports/2026-09-27/FIXES_AND_VALIDATION.md)
 
-RNS Saathi is a collaborative campus navigation project; Sentinell is an investigative aid, not forensic proof.
+</details>
 
-## `~/stack` — 03
+Sentinell is an investigative aid, not forensic proof.
 
-<img src="./assets/neon-stack.svg" width="100%" alt="JavaScript, TypeScript, Python, Node.js, React, Gemini, Canvas, Web Crypto, Playwright, Vercel, Cloudflare, PWA">
+## 03 / Stack
 
-## `~/activity` — 04
+**AI & vision:** Gemini · Canvas · computer vision
 
-<img src="./assets/exe-activity.svg" width="100%" alt="GitHub activity snapshot: 19 public repositories and 491 historical contributions; see the date on the graphic.">
+**Development:** JavaScript · TypeScript · Python · React · Node.js
 
-## `~/contribution-city` — 05
+**Security & shipping:** Web Crypto · Playwright · Vercel · Cloudflare · PWA
+
+## 04 / Activity
+
+**491 contributions** across 2023–2026 (profile snapshot, 16 Dec 2026). **468** in 2026 at that snapshot.
+
+The city below uses a different date range and repository-token data scope, so its count may be lower.
+
+## 05 / Contribution city
 
 <img src="./assets/exe-live-city.svg" width="100%" alt="Contribution skyline — see graphic for date range and data scope.">
 
-<sub>The initial skyline is a historical illustration. A weekly GitHub Actions workflow refreshes it from API-visible daily contribution counts when available; see the date and scope in the graphic. GitHub's native activity calendar is the authoritative record. [Sync status](https://github.com/tejas-ai/tejas-ai/actions/workflows/profile-city.yml).</sub>
+**Weekly city sync:** last 365 completed days, API-visible contributions only. Counts may exclude private activity. GitHub's native contribution calendar remains the authoritative profile record. [Sync status](https://github.com/tejas-ai/tejas-ai/actions/workflows/profile-city.yml).
 
 <details>
 <summary><strong>~/lab — security projects, credentials and more</strong></summary>
