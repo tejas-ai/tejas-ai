@@ -1,0 +1,35 @@
+name: Refresh contribution city
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'
+  push:
+    paths:
+      - '.github/workflows/profile-city.yml'
+      - 'scripts/update-profile.cjs'
+permissions:
+  contents: write
+concurrency:
+  group: profile-city
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'tejas-ai/tejas-ai' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Verify renderer
+        run: node scripts/update-profile.cjs --self-test
+      - name: Fetch GitHub calendar and render
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-profile.cjs
+      - name: Publish only generated artwork
+        run: |
+          git diff --quiet -- assets/exe-live-city.svg && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/exe-live-city.svg
+          git commit -m 'Refresh contribution skyline'
+          git push origin HEAD:main

@@ -46,9 +46,9 @@ RNS Saathi is a collaborative campus navigation project; Sentinell is an investi
 
 ## `~/contribution-city` — 05
 
-<img src="./assets/neon-city.svg" width="100%" alt="Neon city representing 491 historical contributions across four calendar years. Illustrative, not a daily map.">
+<img src="./assets/exe-live-city.svg" width="100%" alt="Contribution skyline — see graphic for date range and data scope.">
 
-<sub>Historical contribution snapshot from December 16, 2026. The skyline represents annual totals, not individual days. GitHub's native activity calendar is the live record.</sub>
+<sub>The initial skyline is a historical illustration. A weekly GitHub Actions workflow refreshes it from API-visible daily contribution counts when available; see the date and scope in the graphic. GitHub's native activity calendar is the authoritative record. [Sync status](https://github.com/tejas-ai/tejas-ai/actions/workflows/profile-city.yml).</sub>
 
 <details>
 <summary><strong>~/lab — security projects, credentials and more</strong></summary>
