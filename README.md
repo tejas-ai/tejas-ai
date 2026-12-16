@@ -1,52 +1,57 @@
 <div align="center">
 
-<img src="./assets/neon-terminal.svg" width="100%" alt="Tejas Handigol — AI builder, AIML student, Bengaluru. Real-time intelligence and secure software.">
+<img src="./assets/exe-hero.svg" width="100%" alt="TEJAS.EXE — Tejas Handigol, AI builder and AIML student at RNS Institute of Technology, Bengaluru.">
 
-[**LinkedIn ↗**](https://www.linkedin.com/in/tejashandigol/) &nbsp; • &nbsp; [**Launch Muse AI ↗**](https://muse-by-tejas.vercel.app/) &nbsp; • &nbsp; [**Repositories ↗**](https://github.com/tejas-ai?tab=repositories)
+[**LINKEDIN**](https://www.linkedin.com/in/tejashandigol/) &nbsp; / &nbsp; [**TRY MUSE AI**](https://muse-by-tejas.vercel.app/) &nbsp; / &nbsp; [**SOURCE & REPOSITORIES**](https://github.com/tejas-ai?tab=repositories)
 
 </div>
 
-## `~/featured-projects` // 01
+> Building real-time AI experiences, privacy-focused tools and software that solves everyday problems.
+
+## `~/featured` — 01
+
+<a href="https://muse-by-tejas.vercel.app/"><img src="./assets/exe-muse.svg" width="100%" alt="Muse AI — native voice, animated avatars and camera intelligence. Concept illustration."></a>
+
+[**Launch Muse AI ↗**](https://muse-by-tejas.vercel.app/)
+
+## `~/projects` — 02
 
 <div align="center">
 
-<a href="https://muse-by-tejas.vercel.app/"><img src="./assets/neon-muse.svg" width="49%" alt="Muse AI — live voice, avatars and visual grounding"></a>
+<a href="https://github.com/tejas-ai/ghostbyte"><img src="./assets/neon-ghost.svg" width="49%" alt="QuietSend — browser steganography and authenticated encryption"></a>
 <img src="./assets/neon-saathi.svg" width="49%" alt="RNS Saathi — offline-first campus navigation">
 
-<a href="https://github.com/tejas-ai/ghostbyte"><img src="./assets/neon-ghost.svg" width="49%" alt="QuietSend — browser steganography and encryption"></a>
-<a href="https://github.com/tejas-ai/orbit-blr"><img src="./assets/neon-orbit.svg" width="49%" alt="ORBIT BLR — Bengaluru tech event discovery"></a>
-
+<a href="https://github.com/tejas-ai/orbit-blr"><img src="./assets/neon-orbit.svg" width="49%" alt="ORBIT BLR — Bengaluru technology event discovery"></a>
 <a href="https://github.com/tejas-ai/SENTINELL-v2.5.0-live"><img src="./assets/neon-sentinell.svg" width="49%" alt="Sentinell — AI-assisted media analysis"></a>
+
 <a href="https://github.com/tejas-ai/prism-ai-rnsit"><img src="./assets/neon-prism.svg" width="49%" alt="PRISM AI — student AI club platform"></a>
 
 </div>
 
-Currently exploring **persistent visual highlighting, multimodal conversation and real-time camera tracking** in Muse AI. RNS Saathi is a collaborative campus project; Sentinell is an investigative aid, not forensic proof.
+**QuietSend // real product, real interface**
 
-## `~/stack` // 02
+[<img src="https://raw.githubusercontent.com/tejas-ai/ghostbyte/main/docs/launch/01-carrier-studio.png" width="100%" alt="Actual screenshot of the QuietSend carrier studio">](https://ghostbyte-seven.vercel.app/)
 
-<img src="./assets/neon-stack.svg" width="100%" alt="Development tools: JavaScript, TypeScript, Python, Node.js, React, Gemini, Canvas, Web Crypto, Playwright, Vercel, Cloudflare and PWA">
+[Live app](https://ghostbyte-seven.vercel.app/) · [Source](https://github.com/tejas-ai/ghostbyte) · [Validation report](https://github.com/tejas-ai/ghostbyte/blob/main/review-reports/2026-09-27/FIXES_AND_VALIDATION.md)
 
-## `~/activity` // 03
+RNS Saathi is a collaborative campus navigation project; Sentinell is an investigative aid, not forensic proof.
 
-<img src="./assets/neon-stats.svg" width="100%" alt="Contribution snapshot as of December 16, 2026: 491 across 2023–2026; 468 in 2026, 22 in 2025, zero in 2024, one in 2023.">
+## `~/stack` — 03
 
-## `~/contribution-city` // 04
+<img src="./assets/neon-stack.svg" width="100%" alt="JavaScript, TypeScript, Python, Node.js, React, Gemini, Canvas, Web Crypto, Playwright, Vercel, Cloudflare, PWA">
 
-<img src="./assets/neon-city.svg" width="100%" alt="Stylized neon skyline representing 491 contributions across four calendar years. Each building represents up to ten contributions within a year. The city is illustrative, not a daily contribution map.">
+## `~/activity` — 04
 
-<sub>Original self-hosted SVG artwork. Counts are a dated snapshot from the profile history, not a live API feed. The standard GitHub activity graph below remains the live record.</sub>
+<img src="./assets/exe-activity.svg" width="100%" alt="GitHub activity snapshot: 19 public repositories and 491 historical contributions; see the date on the graphic.">
+
+## `~/contribution-city` — 05
+
+<img src="./assets/neon-city.svg" width="100%" alt="Neon city representing 491 historical contributions across four calendar years. Illustrative, not a daily map.">
+
+<sub>Historical contribution snapshot from December 16, 2026. The skyline represents annual totals, not individual days. GitHub's native activity calendar is the live record.</sub>
 
 <details>
 <summary><strong>~/lab — security projects, credentials and more</strong></summary>
-
-### Project in focus — QuietSend
-
-[<img src="https://raw.githubusercontent.com/tejas-ai/ghostbyte/main/docs/launch/01-carrier-studio.png" alt="QuietSend browser-based carrier studio" width="100%">](https://ghostbyte-seven.vercel.app/)
-
-Local processing. AES-GCM authenticated encryption. Guided hide and reveal workflows.
-
-[Live app](https://ghostbyte-seven.vercel.app/) · [Source code](https://github.com/tejas-ai/ghostbyte) · [Working screenshots](https://github.com/tejas-ai/ghostbyte#working-screenshots) · [Release validation](https://github.com/tejas-ai/ghostbyte/blob/main/review-reports/2026-09-27/FIXES_AND_VALIDATION.md)
 
 ## What I work with
 
@@ -73,12 +78,13 @@ Local processing. AES-GCM authenticated encryption. Guided hide and reveal workf
 
 </details>
 
+
 ---
 
 <div align="center">
 
-`CREATE. EXPERIMENT. SHIP.`
+`CREATE / EXPERIMENT / SHIP`
 
-**Tejas Handigol** · Bengaluru, India · [Connect on LinkedIn](https://www.linkedin.com/in/tejashandigol/)
+**Tejas Handigol** · Bengaluru, India · [Let's connect](https://www.linkedin.com/in/tejashandigol/)
 
 </div>
