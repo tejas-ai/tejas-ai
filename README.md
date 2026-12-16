@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/exe-hero.svg" width="100%" alt="TEJAS.EXE — Tejas Handigol, AI builder and AIML student at RNS Institute of Technology, Bengaluru.">
+<img src="./assets/exe-hero-smooth.svg" width="100%" alt="TEJAS.EXE — Tejas Handigol, AI builder and AIML student at RNS Institute of Technology, Bengaluru.">
 
 [**LINKEDIN**](https://www.linkedin.com/in/tejashandigol/) &nbsp; / &nbsp; [**TRY MUSE AI**](https://muse-by-tejas.vercel.app/) &nbsp; / &nbsp; [**SOURCE & REPOSITORIES**](https://github.com/tejas-ai?tab=repositories)
 
