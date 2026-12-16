@@ -1,39 +1,65 @@
-## Tejas Handigol
+<div align="center">
 
-CSE (AI & ML) at RNS Institute of Technology, Bengaluru, working toward application security.
+<img src="./assets/profile-header.svg" alt="Tejas Handigol — AI, security and human-centered software" width="100%">
 
-I build security tooling — steganography, applied cryptography, access control — and ship AI products alongside it. Google Cybersecurity Professional Certificate, all nine courses. Currently working through the PortSwigger Web Security Academy.
+[**LinkedIn**](https://www.linkedin.com/in/tejashandigol/) &nbsp; / &nbsp; [**Try Muse AI**](https://muse-by-tejas.vercel.app/) &nbsp; / &nbsp; [**Explore my repositories**](https://github.com/tejas-ai?tab=repositories)
 
-### Featured project — QuietSend v3
+</div>
 
-**Browser-based steganography with local file processing and authenticated encryption.**
+## Hey, I'm Tejas.
 
-[Launch the app](https://ghostbyte-seven.vercel.app/) · [Source & documentation](https://github.com/tejas-ai/ghostbyte) · [Working screenshots](https://github.com/tejas-ai/ghostbyte#working-screenshots)
+I'm a Computer Science (AI & ML) student at **RNS Institute of Technology, Bengaluru**, exploring the intersection of multimodal AI, application security and thoughtful product design.
 
-Built with React, TypeScript, Vite, and the Web Crypto API. Includes guided Hide & Reveal, image and WAV carriers, AES-GCM-256, recipient public keys, file archives, and image comparison tools. No account or API key is required.
+I enjoy turning ideas into usable software — from real-time AI companions to privacy-focused tools and campus navigation.
 
-[![QuietSend carrier studio](https://raw.githubusercontent.com/tejas-ai/ghostbyte/main/docs/launch/01-carrier-studio.png)](https://ghostbyte-seven.vercel.app/)
+## Selected work
 
-Release validation: **26 automated tests, 14 browser regression cases**, and a successful encrypt → download → decrypt workflow on the public deployment. [Read the validation report and limitations](https://github.com/tejas-ai/ghostbyte/blob/main/review-reports/2026-09-27/FIXES_AND_VALIDATION.md).
+| Project | What I'm building |
+| :--- | :--- |
+| **[Muse AI](https://muse-by-tejas.vercel.app/)** | A multimodal AI companion with live voice, animated avatars and camera intelligence. Exploring real-time visual grounding and persistent object highlighting. |
+| **[QuietSend / GhostByte](https://github.com/tejas-ai/ghostbyte)** | Open-source browser steganography with local file processing, authenticated encryption, image and WAV carriers. [Try the app](https://ghostbyte-seven.vercel.app/). |
+| **[ORBIT BLR](https://github.com/tejas-ai/orbit-blr)** | A discovery platform for free, in-person technology events in Bengaluru, with an interactive 3D radar. |
+| **RNS Saathi** | A collaborative campus wayfinding project. My focus: GPS navigation, routing algorithms and offline-first architecture. |
+| **[Sentinell](https://github.com/tejas-ai/SENTINELL-v2.5.0-live)** | AI-assisted audio and image analysis with risk explanations and PDF reports. An investigative aid, not forensic proof. |
+| **[PRISM AI](https://github.com/tejas-ai/prism-ai-rnsit)** | A student AI club platform combining expressive visual design and member workflows. |
 
-### Security
+### Project in focus — QuietSend
 
-- **[QuietSend / GhostByte](https://github.com/tejas-ai/ghostbyte)** — Browser-based steganography with AES-GCM encryption, image and WAV carriers, and local payload processing. [Live app](https://ghostbyte-seven.vercel.app/).
-- **[SecureShare-ABE](https://github.com/tejas-ai/SecureShare-ABE)** — File sharing built on attribute-based encryption: policy-driven access control and secret-key management.
-- **[Hide-and-Seek-Steganography-Suite](https://github.com/tejas-ai/Hide-and-Seek-Steganography-Suite)** — Final-year cybersecurity project. Working LSB encode/decode engine plus the full project report.
-- **[SENTINELL](https://github.com/tejas-ai/SENTINELL-v2.5.0-live)** — Deepfake audio forensics. Spectral artifacts and prosody analysis, with PDF report export.
-- **[StegaVault](https://github.com/tejas-ai/StegaVault---Professional-Steganography-Suite)** — Earlier steganography build; LSB plus AES-GCM in a single-page app.
+[<img src="https://raw.githubusercontent.com/tejas-ai/ghostbyte/main/docs/launch/01-carrier-studio.png" alt="QuietSend browser-based carrier studio" width="100%">](https://ghostbyte-seven.vercel.app/)
 
-### Everything else
+Local processing. AES-GCM authenticated encryption. Guided hide and reveal workflows.
 
-- **[arbutus-technologies](https://github.com/tejas-ai/arbutus-technologies)** — Next.js 15 / React 19 platform, hardened with PBKDF2-SHA512 auth, CSP and HSTS headers, and honeypot rate limiting.
-- **[smart-piggy-bank](https://github.com/tejas-ai/smart-piggy-bank)** — Full-stack savings tracker. Express + React + Drizzle on Neon Postgres, packaged for Android with Capacitor.
-- **[OptiDay-AI](https://github.com/tejas-ai/OptiDay-AI)** · **[CityLens-AR](https://github.com/tejas-ai/CityLens-AR)** · **[LinguistAI](https://github.com/tejas-ai/LinguistAI)** · **[BotanicaAI](https://github.com/tejas-ai/BotanicaAI)** · **[Virtual-Food-Photographer](https://github.com/tejas-ai/Virtual-Food-Photographer)** — Gemini-powered apps.
+[Live app](https://ghostbyte-seven.vercel.app/) · [Source code](https://github.com/tejas-ai/ghostbyte) · [Working screenshots](https://github.com/tejas-ai/ghostbyte#working-screenshots) · [Release validation](https://github.com/tejas-ai/ghostbyte/blob/main/review-reports/2026-09-27/FIXES_AND_VALIDATION.md)
 
-### Stack
+## What I work with
 
-TypeScript · React 19 · Python · Django · Node · Web Crypto API · Vite · Tailwind
+| Area | Tools & interests |
+| :--- | :--- |
+| **AI & vision** | Gemini, multimodal interfaces, computer vision, real-time audio |
+| **Frontend** | JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Canvas |
+| **Backend & data** | Node.js, Express, Python, Django, SQL |
+| **Security** | Web Crypto API, applied cryptography, access control, steganography |
+| **Shipping** | GitHub Actions, Playwright, Vercel, Cloudflare, PWA |
 
-### Elsewhere
+## Security lab
 
-[LinkedIn](https://www.linkedin.com/in/tejashandigol)
+- [SecureShare-ABE](https://github.com/tejas-ai/SecureShare-ABE) — attribute-based encryption and policy-driven file access.
+- [Hide and Seek](https://github.com/tejas-ai/Hide-and-Seek-Steganography-Suite) — LSB steganography engine and project documentation.
+- [StegaVault](https://github.com/tejas-ai/StegaVault---Professional-Steganography-Suite) — earlier experiments with steganography and AES-GCM.
+- [Arbutus Technologies](https://github.com/tejas-ai/arbutus-technologies) — web application development and security hardening.
+
+**Learning:** Google Cybersecurity Professional Certificate (nine courses completed) · PortSwigger Web Security Academy.
+
+## More experiments
+
+[OptiDay AI](https://github.com/tejas-ai/OptiDay-AI) · [CityLens AR](https://github.com/tejas-ai/CityLens-AR) · [LinguistAI](https://github.com/tejas-ai/LinguistAI) · [BotanicaAI](https://github.com/tejas-ai/BotanicaAI) · [Virtual Food Photographer](https://github.com/tejas-ai/Virtual-Food-Photographer) · [Smart Piggy Bank](https://github.com/tejas-ai/smart-piggy-bank)
+
+---
+
+<div align="center">
+
+**Curiosity first. Build with purpose. Keep improving.**
+
+Bengaluru, India &nbsp; · &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/tejashandigol/)
+
+</div>
